@@ -44,6 +44,8 @@ To ground the architecture in how biological intelligence actually balances spee
 **Why Hybrid HDC-DAC for RSI?**  
 Combining HDC’s efficient, composable vector representations with DAC’s structured adaptive control loops—and modeling the division of labor between the **hindbrain**, **hippocampus**, and **large brain**—provides a transparent foundation for experimenting with self-modifying and self-refining cognitive systems.
 
+> **Roadmap Note — Planned DAG Integration:** Future versions plan to layer a sparse **Directed Acyclic Graph (DAG)** on top of the HDC-DAC cluster space. While HDC handles fuzzy, parallel associative thinking inside each node, the DAG will manage explicit causal dependencies, multi-hop execution order, and loop-free termination safety—preventing runaway cycles during RSI updates.
+
 ---
 
 ## Documentation
