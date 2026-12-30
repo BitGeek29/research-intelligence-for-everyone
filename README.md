@@ -31,6 +31,8 @@ This repository explores the intersection of three core computational pillars:
 | **HDC** | **Hyperdimensional Computing** | Brain-inspired representation using high-dimensional vectors (hypervectors) for noise-robust, parallel, one-shot learning. |
 | **DAC** | **Distributed Adaptive Control** | Layered cognitive control framework (reactive, adaptive, and contextual) bridging perception, memory, and action. |
 
+[![Concept](./assets/img/concept.png)](#concept)
+
 ### Biological Inspiration
 
 To ground the architecture in how biological intelligence actually balances speed, memory, and higher-order reasoning, the design generally maps onto three brain regions:
