@@ -17,13 +17,13 @@
 
 **Research Intelligence for Everyone** is a public repository dedicated to sharing ideas, papers, and architectural designs on **Recursive Self-Improvement (RSI)**—making advanced cognitive computing research open, transparent, and accessible to everyone.
 
-Its foundational release (`v1: ideation`) introduces the **Hybrid HDC-DAC Cognitive Architecture**, exploring how brain-inspired computing and layered adaptive control can support systems capable of iterative, self-improving reasoning.
+Its foundational release (`v1: ideation`) introduces the **Hybrid HDC-DAC Cognitive Architecture**, exploring how brain-inspired computing, layered adaptive control, and biological memory systems can support systems capable of iterative, self-improving reasoning.
 
 ---
 
 ## Core Concept
 
-This repository explores the intersection of three core pillars:
+This repository explores the intersection of three core computational pillars:
 
 | Concept | Full Name | Role |
 | :--- | :--- | :--- |
@@ -31,8 +31,18 @@ This repository explores the intersection of three core pillars:
 | **HDC** | **Hyperdimensional Computing** | Brain-inspired representation using high-dimensional vectors (hypervectors) for noise-robust, parallel, one-shot learning. |
 | **DAC** | **Distributed Adaptive Control** | Layered cognitive control framework (reactive, adaptive, and contextual) bridging perception, memory, and action. |
 
+### Biological Inspiration
+
+To ground the architecture in how biological intelligence actually balances speed, memory, and higher-order reasoning, the design generally maps onto three brain regions:
+
+| Brain Region | Biological Function | Architectural Role (Conceptual) |
+| :--- | :--- | :--- |
+| **Hindbrain** | Manages vital autonomous functions, basic reflexes, balance, and low-level motor coordination. | **Reactive Control Layer:** Handles fast, low-latency, survival/baseline responses and stable execution loops without needing heavy deliberation. |
+| **Hippocampus** | Central to memory formation, spatial navigation, and rapidly encoding new episodic experiences. | **Episodic & Adaptive Memory Layer:** Supports rapid, one-shot encoding and indexing (naturally pairing with HDC hypervectors) before knowledge is consolidated. |
+| **Main / Large Brain (Cerebrum / Neocortex)** | Responsible for high-level cognition, abstract reasoning, language, planning, and long-term knowledge storage. | **Contextual & Self-Improvement Layer:** Integrates long-term representations, runs strategic planning, and drives the **RSI loop** by evaluating and refining lower-level behaviors. |
+
 **Why Hybrid HDC-DAC for RSI?**  
-Combining HDC’s efficient, composable vector representations with DAC’s structured adaptive control loops provides a transparent foundation for experimenting with self-modifying and self-refining cognitive systems.
+Combining HDC’s efficient, composable vector representations with DAC’s structured adaptive control loops—and modeling the division of labor between the **hindbrain**, **hippocampus**, and **large brain**—provides a transparent foundation for experimenting with self-modifying and self-refining cognitive systems.
 
 ---
 
