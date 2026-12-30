@@ -1,15 +1,16 @@
 # Decoupled Cognition: A Hybrid LLM-Hindbrain and Hyperdimensional DAC Architecture for Recursive Self-Improvement
 
-*Offloading Associative Memory, Parallel Reasoning, and Weight-Space Adaptation to External Hyperdimensional Computing Clusters via Hybrid Agent Tool Calling*
-
-**Technical White Paper • Cognitive Systems Architecture**  
-**Architecture Specification • Version 1.0 • Target Paradigm: R3-Freedom RSI Agents**
+> **Technical White Paper** • Cognitive Systems Architecture  
+> **Version:** 1.0 • **Target Paradigm:** R3-Freedom RSI Agents  
+> *Offloading Associative Memory, Parallel Reasoning, and Weight-Space Adaptation to External Hyperdimensional Computing Clusters via Hybrid Agent Tool Calling*
 
 ---
 
 ## Abstract
 
-Contemporary Large Language Model (LLM) agents treat parametric weights as static knowledge stores and context windows as ephemeral working memory. While Retrieval-Augmented Generation (RAG) mitigates factual staleness, it remains passive: the LLM still bears the entire computational burden of multi-hop reasoning, conflict resolution, and abstraction. Furthermore, achieving Recursive Self-Improvement (RSI) via gradient-based fine-tuning is computationally prohibitive and prone to catastrophic forgetting. This white paper introduces a decoupled cognitive architecture that relegates the LLM to a fast, frozen linguistic *hindbrain* while offloading memory, associative processing, and self-modification to an external *big brain* constructed from Hyperdimensional Computing (HDC) and Direct-Access Cluster (DAC) vector addressing. Operating on 10,000-dimensional bipolar hypervectors, the HDC-DAC engine performs one-shot bundling, binding, and parallel resonance search outside the transformer. By treating mutable HDC cluster prototypes as a weight-space equivalent, the system unlocks **R3 freedom**—Reflect, Rewrite, and Re-route—enabling continuous, real-time RSI without altering LLM parameters.
+Contemporary Large Language Model (LLM) agents treat parametric weights as static knowledge stores and context windows as ephemeral working memory. While Retrieval-Augmented Generation (RAG) mitigates factual staleness, it remains passive: the LLM still bears the entire computational burden of multi-hop reasoning, conflict resolution, and abstraction. Furthermore, achieving Recursive Self-Improvement (RSI) via gradient-based fine-tuning is computationally prohibitive and prone to catastrophic forgetting.
+
+This white paper introduces a decoupled cognitive architecture that relegates the LLM to a fast, frozen linguistic *hindbrain* while offloading memory, associative processing, and self-modification to an external *big brain* constructed from **Hyperdimensional Computing (HDC)** and **Direct-Access Cluster (DAC)** vector addressing. Operating on 10,000-dimensional bipolar hypervectors, the HDC-DAC engine performs one-shot bundling, binding, and parallel resonance search outside the transformer. By treating mutable HDC cluster prototypes as a weight-space equivalent, the system unlocks **R3 freedom**—**Reflect**, **Rewrite**, and **Re-route**—enabling continuous, real-time RSI without altering LLM parameters.
 
 ---
 
@@ -19,8 +20,8 @@ Current autonomous agent frameworks rely on scaling context windows and chaining
 
 Biological intelligence avoids this bottleneck through strict functional specialization. The brainstem and cerebellum (hindbrain) execute low-level motor coordination, syntax, and reflex loops with high reliability, whereas the neocortex (cerebrum) maintains distributed associative memory, executes parallel pattern completion, and undergoes continuous synaptic rewiring. Applying this principle to artificial agents yields a hybrid topology connected by structured tool calling:
 
-* **The Hindbrain (Small, Frozen LLM):** Dedicated strictly to natural language parsing, intent extraction, structured JSON tool-call dispatch, and fluent response synthesis. It requires minimal parametric knowledge.
-* **The Big Brain (HDC-DAC Cluster Hub):** A stateful, non-parametric associative processor implemented as an external agent tool. It encodes dense embeddings into hypervectors, organizes them into addressable clusters, executes algebraic reasoning in constant or near-constant time, and rewrites its own memory topology via Recursive Self-Improvement.
+- **The Hindbrain (Small, Frozen LLM):** Dedicated strictly to natural language parsing, intent extraction, structured JSON tool-call dispatch, and fluent response synthesis. It requires minimal parametric knowledge.
+- **The Big Brain (HDC-DAC Cluster Hub):** A stateful, non-parametric associative processor implemented as an external agent tool. It encodes dense embeddings into hypervectors, organizes them into addressable clusters, executes algebraic reasoning in constant or near-constant time, and rewrites its own memory topology via Recursive Self-Improvement.
 
 ---
 
@@ -47,6 +48,7 @@ Communication between the linguistic hindbrain and the hyperdimensional big brai
 |  * R3 RSI Engine  : Rewrite, Recombine, and Re-route prototypes   |
 +-------------------------------------------------------------------+
 ```
+
 *Figure 1: Asymmetric cognitive split showing the hybrid tool-calling loop between the linguistic hindbrain and the external HDC-DAC big brain.*
 
 | Architectural Dimension | Standard Vector RAG + LLM | Hybrid LLM-Hindbrain + HDC-DAC |
@@ -73,9 +75,9 @@ This locality-sensitive projection preserves cosine similarity from the dense em
 
 To prevent flat-search degradation at scale, memory is partitioned into **Direct-Access Clusters (DAC)**. Each cluster $C_i$ represents a coherent cognitive domain, skill, or causal schema and maintains three core structures:
 
-* **Prototype Hypervector ($\mathbf{p}_i$):** A bundled superposition of all validated experiences and rules assigned to the cluster, computed via element-wise majority sum: $\mathbf{p}_i = \text{sign}\left(\sum \mathbf{h}_k\right)$.
-* **Direct-Access Key (DAC Address):** A sparse routing key enabling $O(1)$ or $O(\log k)$ dispatch to specific domains (e.g., *causal logic*, *code synthesis*, *domain constraints*, or *error heuristics*).
-* **Role-Filler Relationship Graph:** Structural knowledge is encoded directly as bound pairs using orthogonal role vectors: $\mathbf{R} = (\mathbf{r}_{\text{cause}} \otimes \mathbf{p}_A) \oplus (\mathbf{r}_{\text{effect}} \otimes \mathbf{p}_B)$.
+- **Prototype Hypervector ($\mathbf{p}_i$):** A bundled superposition of all validated experiences and rules assigned to the cluster, computed via element-wise majority sum: $\mathbf{p}_i = \text{sign}\left(\sum \mathbf{h}_k\right)$.
+- **Direct-Access Key (DAC Address):** A sparse routing key enabling $O(1)$ or $O(\log k)$ dispatch to specific domains (e.g., *causal logic*, *code synthesis*, *domain constraints*, or *error heuristics*).
+- **Role-Filler Relationship Graph:** Structural knowledge is encoded directly as bound pairs using orthogonal role vectors: $\mathbf{R} = (\mathbf{r}_{\text{cause}} \otimes \mathbf{p}_A) \oplus (\mathbf{r}_{\text{effect}} \otimes \mathbf{p}_B)$.
 
 ### 4.1 Executing Thought Outside the Transformer
 
@@ -97,11 +99,14 @@ In conventional neural networks, Recursive Self-Improvement requires altering bi
 | **Rewrite** | Weighted bundling: $\mathbf{p}_i \leftarrow \text{sign}(\mathbf{p}_i + \alpha \cdot \mathbf{h}_{\text{outcome}})$. | One-shot synaptic reinforcement or inhibition without gradient descent. |
 | **Re-route / Recombine** | Synthesize new clusters via binding ($\mathbf{p}_{\text{new}} = \mathbf{p}_A \otimes \mathbf{p}_B$) or split high-entropy clusters. | Forms higher-order abstractions and dynamically prunes failing paths. |
 
-Because the hindbrain LLM remains entirely frozen during this lifecycle, linguistic stability and instruction-following fidelity are preserved even as the agent aggressively rewires its underlying reasoning graph inside the DAC memory hub.
+> [!TIP]
+> Because the hindbrain LLM remains entirely frozen during this lifecycle, linguistic stability and instruction-following fidelity are preserved even as the agent aggressively rewires its underlying reasoning graph inside the DAC memory hub.
 
 ---
 
 ## 6. Hybrid Agent Tool Schema and Reference Implementation
+
+### 6.1 Tool Schema (`json`)
 
 To enforce clean separation of concerns, the hindbrain LLM is constrained to a minimal tool interface exposing four atomic operations over the HDC-DAC substrate:
 
@@ -128,12 +133,14 @@ To enforce clean separation of concerns, the hindbrain LLM is constrained to a m
   }
 }
 ```
-*Listing 1: Strict JSON tool schema bridging the LLM hindbrain to the HDC-DAC big brain.*
+
+### 6.2 Reference Engine (`python`)
 
 A minimal reference implementation of the core HDC-DAC engine demonstrates the vector-to-hypervector sensory bridge, parallel resonance querying, and one-shot RSI cluster synthesis:
 
 ```python
 import numpy as np
+
 
 class HDCDACBrain:
     def __init__(self, embed_dim=384, hv_dim=10000, seed=42):
@@ -188,14 +195,15 @@ class HDCDACBrain:
             "score": (self.clusters[cid_a]["score"] + self.clusters[cid_b]["score"]) / 2,
         }
 ```
-*Listing 2: Core Python implementation of the HDC-DAC associative engine and RSI update loop.*
 
 ---
 
 ## 7. Operational Trade-offs and Scaling Safeguards
 
-* **Superposition Capacity:** A 10,000-dimensional bipolar hypervector reliably superposes roughly 50 to 100 orthogonal items before cross-talk noise degrades retrieval fidelity. Production DAC routers must enforce an automatic *cluster split* when item count exceeds threshold or internal variance spikes.
-* **Symbolic Grounding:** Hypervectors excel at structural matching and prototype retrieval rather than generating novel prose. Maintaining a lightweight key-value lookup table mapping cluster IDs to concise textual anchors ensures the hindbrain LLM always receives deterministic, hallucination-free inputs.
+> [!WARNING]
+> **Superposition Capacity:** A 10,000-dimensional bipolar hypervector reliably superposes roughly 50 to 100 orthogonal items before cross-talk noise degrades retrieval fidelity. Production DAC routers must enforce an automatic *cluster split* when item count exceeds threshold or internal variance spikes.
+
+- **Symbolic Grounding:** Hypervectors excel at structural matching and prototype retrieval rather than generating novel prose. Maintaining a lightweight key-value lookup table mapping cluster IDs to concise textual anchors ensures the hindbrain LLM always receives deterministic, hallucination-free inputs.
 
 ---
 
