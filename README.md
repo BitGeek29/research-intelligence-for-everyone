@@ -31,7 +31,7 @@ This repository explores the intersection of three core computational pillars:
 | **HDC** | **Hyperdimensional Computing** | Brain-inspired representation using high-dimensional vectors (hypervectors) for noise-robust, parallel, one-shot learning. |
 | **DAC** | **Distributed Adaptive Control** | Layered cognitive control framework (reactive, adaptive, and contextual) bridging perception, memory, and action. |
 
-[![Concept](./assets/img/concept.png)](#concept)
+[![Concept](./ideation/assets/img/concept.png)](#concept)
 
 ### Biological Inspiration
 
@@ -54,8 +54,8 @@ Combining HDC’s efficient, composable vector representations with DAC’s stru
 
 Read the foundational white paper in your preferred format:
 
-* **[Hybrid HDC-DAC Cognitive Architecture White Paper (PDF)](./Hybrid%20HDC-DAC%20Cognitive%20Architecture%20White%20Paper.pdf)** — Formatted version for reading and sharing.
-* **[Hybrid HDC-DAC Cognitive Architecture White Paper (Markdown)](./hybrid_hdc_dac_cognitive_architecture_white_paper.md)** — Plain-text source for easy diffs, notes, and pull requests.
+* **[Hybrid HDC-DAC Cognitive Architecture White Paper (PDF)](./ideation/Hybrid%20HDC-DAC%20Cognitive%20Architecture%20White%20Paper.pdf)** — Formatted version for reading and sharing.
+* **[Hybrid HDC-DAC Cognitive Architecture White Paper (Markdown)](./ideation/hybrid_hdc_dac_cognitive_architecture_white_paper.md)** — Plain-text source for easy diffs, notes, and pull requests.
 
 
 ---
